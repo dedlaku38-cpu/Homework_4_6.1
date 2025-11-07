@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeoAbstractApp", "GeoAbstractApp\GeoAbstractApp.csproj", "{892CC8FF-781E-48CC-9E54-21216487FC7A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeoInterfaceApp", "GeoInterfaceApp\GeoInterfaceApp.csproj", "{72E92294-DC4C-4770-BF0A-7CA5A4A3EE2F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{892CC8FF-781E-48CC-9E54-21216487FC7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{892CC8FF-781E-48CC-9E54-21216487FC7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{892CC8FF-781E-48CC-9E54-21216487FC7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{892CC8FF-781E-48CC-9E54-21216487FC7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72E92294-DC4C-4770-BF0A-7CA5A4A3EE2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72E92294-DC4C-4770-BF0A-7CA5A4A3EE2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72E92294-DC4C-4770-BF0A-7CA5A4A3EE2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72E92294-DC4C-4770-BF0A-7CA5A4A3EE2F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3EE2908B-05CA-42A6-B9B0-50704A90D385}
+	EndGlobalSection
+EndGlobal
